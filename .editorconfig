@@ -1,0 +1,46 @@
+# ==============================================================================
+# .editorconfig — Nerve FM Docs
+# ------------------------------------------------------------------------------
+# Keeps every editor (VS Code, Kate, Vim, whatever's on the studio desk at
+# 3am) singing from the same hymn sheet. Mostly Markdown lore for now.
+#
+# @see https://editorconfig.org
+# @see https://spec.editorconfig.org
+# ==============================================================================
+
+# Stop searching parent directories, this is the top of the transmitter tower.
+root = true
+
+# ------------------------------------------------------------------------------
+# Defaults for every file
+# ------------------------------------------------------------------------------
+[*]
+charset = utf-8
+end_of_line = lf
+indent_style = space
+indent_size = 2
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+# ------------------------------------------------------------------------------
+# Markdown
+# ------------------------------------------------------------------------------
+# Trailing whitespace is left alone because two trailing spaces are a hard
+# line break in Markdown (handy for addresses, poems, station IDs, etc.).
+# max_line_length is a soft guide for editors that show a ruler; prose
+# wrapping is not enforced.
+[*.{md,markdown}]
+trim_trailing_whitespace = false
+max_line_length = 120
+
+# ------------------------------------------------------------------------------
+# Config & data files (for future tooling: linters, site generators, etc.)
+# ------------------------------------------------------------------------------
+[*.{json,yml,yaml,toml}]
+indent_size = 2
+
+# ------------------------------------------------------------------------------
+# Makefiles insist on real tabs. Here just in case one ever wanders in.
+# ------------------------------------------------------------------------------
+[Makefile]
+indent_style = tab
