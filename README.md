@@ -517,6 +517,12 @@ day job was engineering: keeping the transmitter and studios running and steerin
 of cable, MTV and video. In the mid-80s, when the bulletin board boom swept Boston, she put the station online
 with a dial-up board that took requests, carried gig listings, and became a meeting place for the local scene.
 
+She built it around the people who would use it, not the other way round. Requests came off the board onto
+tractor-feed paper and landed on the desk like the phone slips, so Mike & Chris and the rest of the air staff
+never had to touch a keyboard. If the board crashed at three in the morning, the DJ still had the last printout
+and the phone lines; nothing on air ever depended on the machine staying up. Her rule was simple: print it, don't
+make the DJ read a screen. That's why the station took to it, when so much new tech made people feel stupid.
+
 She was also why so much of the 80s Nerve survives on tape. In a historic building she couldn't drill into much,
 she rigged the crude wall-mounted camcorders that are still up today, and when the tripod camcorder arrived in
 the corner in the mid-80s, she made sure it was running for the interviews, live sets and Wall signings that
@@ -559,7 +565,7 @@ first on the old machine-named ARPANET hosts and later on `mit.edu`, and she pos
 80s. Most of it is lost, but a few posts survive in the old Usenet archives, preserved by accident. Luna has
 read every one of them.
 
-On the radio, from `net.music`, 1984:
+On the radio, a thread from `net.music`, November 1984:
 
 ```text
 From: CYNTHIA@MIT-MC.ARPA
@@ -579,13 +585,76 @@ net address. Yes, really. Somebody has to be the first.
 -- Cynthia (Sin)
    WNVE 95.1 The Nerve, Boston  |  "the strange, the new, and the
                                     difficult, all night long"
+-----------------------------------------------------------------------
+From: dmr@bu-cs.UUCP
+Subject: Re: Boston overnight radio - new music, no playlist
+Date: Fri, 9-Nov-84 11:20:03 EST
+
+> No playlist, never has been.
+
+Every station says that. Then you hear the same twelve songs
+between the car and the dorm. What's the catch?
+-----------------------------------------------------------------------
+From: CYNTHIA@MIT-MC.ARPA
+Subject: Re: Boston overnight radio - new music, no playlist
+Date: Sat, 10-Nov-84 04:02:47 EST
+
+> What's the catch?
+
+The catch is you have to be awake at 3am. Tune in tonight and
+count. If you hear the same song twice before 5 I'll read your
+net address on air and admit you were right.
+-----------------------------------------------------------------------
+From: dmr@bu-cs.UUCP
+Subject: Re: Boston overnight radio - new music, no playlist
+Date: Sat, 10-Nov-84 13:55:19 EST
+
+OK. I counted. I lost. I also missed a problem set because I
+couldn't turn it off. What was the thing after the Minutemen?
+-----------------------------------------------------------------------
+From: kat@brunix.UUCP
+Subject: Re: Boston overnight radio - new music, no playlist
+Date: Sun, 11-Nov-84 01:17:38 EST
+
+Providence here. We get you at night if the wind is right and
+I hold the radio out the window. Worth it. Request: anything
+off the new Cocteau Twins, please, for the girls on the third
+floor who are pretending to study.
+-----------------------------------------------------------------------
+From: CYNTHIA@MIT-MC.ARPA
+Subject: Re: Boston overnight radio - new music, no playlist
+Date: Sun, 11-Nov-84 04:48:10 EST
+
+Played it at 2:15 for "kat at brunix and the third floor."
+Pretty sure that's the first Usenet request ever read on air.
+Hold the radio higher next time.
+
+dmr: it was a demo. No label yet. Call the station and ask
+nicely and I'll tape you a copy, because that's what this is for.
 ```
 
-On the bulletin board, from `net.dcom`, 1985:
+On the bulletin board, a thread from `net.dcom`, September 1985:
 
 ```text
-From: cynthia@mit-eddie.UUCP
+From: ljt@wpi.UUCP
 Newsgroups: net.dcom
+Subject: running a BBS on a radio station's spare line
+Date: Mon, 16-Sep-85 19:12:40 EDT
+Organization: Worcester Polytechnic Institute
+
+I volunteer at a small college station and I want to put a board
+on our spare phone line for requests and gig listings. Has anyone
+actually done this? Doesn't the station hate it?
+-----------------------------------------------------------------------
+From: rgw@harvard.UUCP
+Subject: Re: running a BBS on a radio station's spare line
+Date: Tue, 17-Sep-85 09:41:07 EDT
+
+Watch the phone company. If they find out there's a modem on the
+line they'll try to bill it as a business line, and a station is
+already a business. Ask before they ask you.
+-----------------------------------------------------------------------
+From: cynthia@mit-eddie.UUCP
 Subject: Re: running a BBS on a radio station's spare line
 Date: Tue, 17-Sep-85 22:06:51 EDT
 Organization: WNVE 95.1 The Nerve, Boston MA
@@ -602,10 +671,38 @@ Practical tips from someone who learned them the hard way:
  - keep the message boards. The requests are why people call.
    The boards are why they stay.
 
+rgw is right about the phone company. We pay business rates. Sam
+says it's the best money the station spends, and he's right.
+
+-- Cynthia (Sin), WNVE Boston
+-----------------------------------------------------------------------
+From: ljt@wpi.UUCP
+Subject: Re: running a BBS on a radio station's spare line
+Date: Wed, 18-Sep-85 16:30:22 EDT
+
+> machine I mostly built from parts
+
+What software, though? I can solder. I can't write a BBS.
+-----------------------------------------------------------------------
+From: cynthia@mit-eddie.UUCP
+Subject: Re: running a BBS on a radio station's spare line
+Date: Thu, 19-Sep-85 03:58:14 EDT
+
+> I can't write a BBS.
+
+You can, you just haven't yet. Mine started as two hundred lines
+that answered the phone, asked for a song, and wrote it to a
+file. Everything else came later, one bad night at a time.
+
+Start with the request line. Nobody needs a message base on day
+one. Mail me and I'll send you what I've got. It's ugly, it's
+commented, and it works. Come down to Tremont Street some night
+and I'll show you the printer, which is the real star.
+
 -- Cynthia (Sin), WNVE Boston
 ```
 
-On the crisis, from `soc.motss`, 1987:
+On the crisis, a thread from `soc.motss`, October 1987:
 
 ```text
 From: cynthia@eddie.mit.edu
@@ -630,6 +727,65 @@ until somebody bigger than an overnight DJ says it too.
 
 -- Cynthia (Sin)
    WNVE 95.1 The Nerve, Boston  |  midnight to 5, most nights
+-----------------------------------------------------------------------
+From: jls@well.UUCP
+Subject: Re: Boston: vigil Saturday, and a thank-you nobody else is saying
+Date: Wed, 14-Oct-87 12:31:56 PDT
+
+Just back from Washington. If you weren't there: the Quilt was
+laid out on the Mall on Sunday morning and they read the names
+for hours. A lot of the people walking between the panels holding
+up the ones who couldn't stand were women. Same as here in SF.
+Same as everywhere, I'd bet.
+
+Thank you for saying it, Boston. Light one for us Saturday.
+-----------------------------------------------------------------------
+From: mbd@brandeis.UUCP
+Subject: Re: Boston: vigil Saturday, and a thank-you nobody else is saying
+Date: Thu, 15-Oct-87 07:48:02 EDT
+
+Posting from my girlfriend's account, I don't do computers.
+
+I was one of the three on the air Tuesday night. I want to say
+we don't do it to be thanked, and that's true. But I drove home
+from a double after that and cried in the car with the radio on,
+because someone said it out loud where other people could hear.
+
+We'll be at the vigil. We'll be the ones who look tired.
+-----------------------------------------------------------------------
+From: rjk@husc6.UUCP
+Subject: Re: Boston: vigil Saturday, and a thank-you nobody else is saying
+Date: Thu, 15-Oct-87 23:14:40 EDT
+
+> I'll keep saying it on air until somebody bigger than an
+> overnight DJ says it too.
+
+You're not small, Sin. I've been listening since I was too scared
+to tell anyone why I liked your show so much. Last winter you read
+out the number for the hotline and I wrote it on my hand and
+called it the next morning. I'm OK. Negative, and OK, and out.
+
+I'm not saying who I am. I just wanted you to know it reaches.
+-----------------------------------------------------------------------
+From: cynthia@eddie.mit.edu
+Subject: Re: Boston: vigil Saturday, and a thank-you nobody else is saying
+Date: Fri, 16-Oct-87 03:36:09 EDT
+
+mbd: you look tired because you are tired, and because you've
+been carrying more than anybody should. I'll find you on the Common.
+I'll be the tall one with too many candles.
+
+rjk: I read this on the air tonight without your name. The phones
+lit up for an hour. Some nights I wonder if anyone is out there at
+3am. Thank you for telling me someone is.
+
+jls: one for SF on Saturday. Promise.
+
+For anyone who missed Tuesday: I taped it. I tape all of them.
+Somebody, someday, is going to need to know we were here.
+
+-- Cynthia (Sin)
+   WNVE 95.1 The Nerve, Boston  |  midnight to 5, most nights
 ```
 
 #### **Travis**
@@ -650,7 +806,8 @@ a working voice actor, flying out to Los Angeles for a month or so at a time to 
 works nights; the other part is that he likes them. His overnights are a choice, not a punishment, a tradition he
 inherited from Sin. Along with his best friend Zombie Boy George, who followed him around as a kid and never
 stopped, he looks after the Nerve's archives, digitisation and the decks, 8-tracks, vinyl and computers that let
-any DJ spin whatever they bring. At live remotes the two of them are crowd favourites.
+any DJ spin whatever they bring. That comes from the one rule he inherited from Sin along with the board: if
+Mike & Chris can't use it, it isn't finished. At live remotes the two of them are crowd favourites.
 
 #### **Danielle**
 
