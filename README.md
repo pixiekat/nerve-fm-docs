@@ -241,8 +241,13 @@ Supported anti-war movements and civil rights through music. Danny O'Donovan joi
 quickly becoming Sam's most trusted voice on air. His 1978 interview with Debbie Harry and Blondie — before
 the band had broken nationally — became one of the station's most celebrated moments.
 
+That same year, with the station a decade old, Sam made a deliberate choice about the next ten. He hired
+Cynthia, a young MIT computer science graduate who had grown up listening to the Nerve, with one brief: get the
+station ready for whatever came next. The scrappy 70s station would need more than passion to survive the 80s.
+
 - Social Stance: Supported anti-war movements and civil rights
 - Musical Influence: Amplified messages of peace and love through rock music.
+- Sam hires Cynthia to modernise the station (1978).
 
 **The 1980s**: ***Expanding Horizons***
 
@@ -250,11 +255,25 @@ The decade's defining moment came when Danny invited AIDS activists, members of 
 families of victims on air during the height of Ronald Reagan's silence on the crisis — one of the most
 controversial and praised broadcasts in the station's history.
 
+Danny gave the crisis a human face, but he wasn't the only voice. Overnight, Sin spoke for her own community:
+angry at the government's silence, reading out where the vigils and actions were, backing ACT UP when it arrived
+in 1987, and putting on air the lesbian nurses and blood donors who cared for gay men when almost no one else
+would, and who almost no one thanked. Between Danny's landmark broadcasts, Sin's steady overnights, and Mike &
+Chris taking on the powerful every morning, the Nerve fought the 80s in three different registers.
+
+Behind the microphones, the Nerve was quietly catching up with the future. When cable and MTV reached Boston,
+Cynthia pushed the station into video, and when the bulletin board boom hit in the mid-80s, the Nerve followed
+it with a dial-up board of its own. Listeners could type in a request at two in the morning and hear it on air
+twenty minutes later. The Nerve never invented any of it, but it was always quick to be ready.
+
 - Genre Inclusion: Embraced punk, new wave, and indie rock
 - Cultural Hub: Became a center for counter-culture
 - Station's Motto: “The Rock Radio Revolution”
 - Danny O'Donovan takes over the Rock Cafe (around 1979–80).
-- Travis starts as an intern (1988).
+- Cynthia brings the station into video as cable and MTV arrive (early 1980s).
+- The Nerve's dial-up bulletin board goes live, taking requests and hosting the local scene (mid-1980s).
+- Cynthia leaves for the tech corridor on good terms (1988).
+- Travis starts as an intern and inherits the board (1988).
 - Travis finds Jack DeAngelis's discs, notebooks, and diagrams behind the basement drywall (1989).
 
 **The 1990s**: ***Grunge and Alternative Takeover***
@@ -483,6 +502,156 @@ breakout moment and biggest moment of his career when he interviewed Debbie Harr
 start of their careers. His children, Zombie Boy George and Kayla Sparkles, carry on the tradition of Nerve in
 their own work at the Nerve.
 
+#### **Cynthia** &mdash; ***On air as Sin***
+
+Cynthia was born in Boston around 1955, just as television was becoming part of every living room, and she spent
+her childhood taking those sets apart and putting them back together better than before. She was twelve in May
+1967, listening under the covers on a transistor radio, when a little station on Tremont Street came on the
+air. By her teens she was building kits, running ham radio, and filling her bedroom with salvaged electronics.
+MIT noticed. She studied computer science there through the mid-70s, close enough to the early ARPANET and the
+first home computers to see what was coming years before most people did.
+
+In 1978, with the Nerve ten years old, Sam hired her to take the station into its second decade. Cynthia, a
+trans woman, was given the keys to the station's future, and it was never treated as anything remarkable. Her
+day job was engineering: keeping the transmitter and studios running and steering the Nerve through the arrival
+of cable, MTV and video. In the mid-80s, when the bulletin board boom swept Boston, she put the station online
+with a dial-up board that took requests, carried gig listings, and became a meeting place for the local scene.
+
+She was also why so much of the 80s Nerve survives on tape. In a historic building she couldn't drill into much,
+she rigged the crude wall-mounted camcorders that are still up today, and when the tripod camcorder arrived in
+the corner in the mid-80s, she made sure it was running for the interviews, live sets and Wall signings that
+mattered. More importantly, she set the habits: label everything, store it properly, and never tape over the
+good stuff. When *Chronicle* came calling in 1990, the archive was ready, and the AIDS-era tapes the station
+keeps for history, shared with HRC and other LGBTQ foundations, exist because of the care she took with them.
+It's a straight line from Jack's aluminium discs, through Cynthia's tapes, to the digitising Travis and Zombie Boy
+George do today.
+
+Like every board op at the Nerve, she could take an overnight if she wanted one, and she did. On air she was
+**Sin**, a low, late-night voice playing the strange, new and difficult records nobody else would touch. She came
+up alongside Danny, hired the same year as his breakout, and the two shared the airwaves for a decade.
+
+When AIDS came, Sin's overnights became something more. Danny's broadcasts brought victims and families to the
+microphone; Sin was one of the community speaking for itself, every night. She named the government's inaction
+for what it was, kept listeners up to date on vigils and actions, and stood behind ACT UP from 1987. Above all, she
+gave airtime to the people the story kept leaving out: the lesbians who nursed gay men when others wouldn't touch
+them, staffed the hospices, and gave blood when gay men couldn't. At two in the morning, Sin was often the only
+one thanking them.
+
+In 1988, aged 33, she left for the booming tech corridor west of Boston, with no ill will on either side. She
+had done what Sam hired her to do, and she handed the board to a new intern named Travis. After the crash she
+came home to Boston, and by the mid-90s she was in New York, building MTV's online presence, doing on a national
+scale what she had done for the Nerve in the 80s. Sam always saw that as her carrying on the work, not leaving
+it.
+
+MTV hired an engineer, but they knew they were getting more than that. Through the 80s Sin had been doing on
+radio what the original VJs were doing on television; she always named Nina Blackwood, Martha Quinn and
+Downtown Julie Brown as inspirations. She understood from the inside what had made MTV good. While the network
+moved towards reality television, she gravitated towards the shows that still carried that spirit, like
+*120 Minutes* and *Unplugged*, and her creative input there was never in her job title. Her fingerprints were
+on the parts of 90s MTV that still felt like the 80s.
+
+She and Danny are still friendly, the way old colleagues are after a dozen years and three cities.
+
+##### From the Usenet archive
+
+Some of Sin survives outside the Nerve's basement. Cynthia held on to her MIT account long after graduating,
+first on the old machine-named ARPANET hosts and later on `mit.edu`, and she posted to Usenet throughout the
+80s. Most of it is lost, but a few posts survive in the old Usenet archives, preserved by accident. Luna has
+read every one of them.
+
+On the radio, from `net.music`, 1984:
+
+```text
+From: CYNTHIA@MIT-MC.ARPA
+Newsgroups: net.music
+Subject: Boston overnight radio - new music, no playlist
+Date: Fri, 9-Nov-84 03:41:12 EST
+Organization: WNVE 95.1 The Nerve, Boston MA
+
+If you're in range of Boston and awake at a stupid hour, I do the
+overnight on WNVE 95.1 most nights, midnight to 5. No playlist,
+never has been. Tonight was Husker Du into the Cocteau Twins into
+something a kid handed me at the Rat in a paper bag. It was good.
+
+Requests by phone, or tell me here and I'll read it out with your
+net address. Yes, really. Somebody has to be the first.
+
+-- Cynthia (Sin)
+   WNVE 95.1 The Nerve, Boston  |  "the strange, the new, and the
+                                    difficult, all night long"
+```
+
+On the bulletin board, from `net.dcom`, 1985:
+
+```text
+From: cynthia@mit-eddie.UUCP
+Newsgroups: net.dcom
+Subject: Re: running a BBS on a radio station's spare line
+Date: Tue, 17-Sep-85 22:06:51 EDT
+Organization: WNVE 95.1 The Nerve, Boston MA
+
+> Has anyone actually done this? Doesn't the station hate it?
+
+We've been up since spring. One spare line, a Hayes 1200, and a
+machine I mostly built from parts. Management doesn't hate it,
+management asks me every morning how many requests came in.
+
+Practical tips from someone who learned them the hard way:
+ - print the request queue, don't make the DJ read a screen
+ - label every backup tape, the day you don't is the day it dies
+ - keep the message boards. The requests are why people call.
+   The boards are why they stay.
+
+-- Cynthia (Sin), WNVE Boston
+```
+
+On the crisis, from `soc.motss`, 1987:
+
+```text
+From: cynthia@eddie.mit.edu
+Newsgroups: soc.motss
+Subject: Boston: vigil Saturday, and a thank-you nobody else is saying
+Date: Wed, 14-Oct-87 02:52:30 EDT
+Organization: WNVE 95.1 The Nerve, Boston MA
+
+Vigil on the Common Saturday at dusk. Bring a candle, bring a name.
+ACT UP Boston folks will be there with info if you want to do more
+than hold a candle, and you should.
+
+And while I have you. I keep hearing about the doctors and the
+politicians, and almost never about the women who are actually
+doing the work. The lesbians who sit with our boys when their own
+families won't. Who change the sheets, who run the blood drives
+because we're not allowed to give. I had three of them on the air
+last night. One of them has buried eleven friends since '84.
+
+Nobody thanks them. So: thank you. I'll keep saying it on air
+until somebody bigger than an overnight DJ says it too.
+
+-- Cynthia (Sin)
+   WNVE 95.1 The Nerve, Boston  |  midnight to 5, most nights
+```
+
+#### **Travis**
+
+Travis is the reason the station doesn't fall apart. He started as an intern in 1988 and inherited the
+bulletin board from Cynthia within months. The following year, while digging around the basement, he found Jack
+DeAngelis's aluminum discs, notebooks and diagrams behind the drywall, and he spent years afterwards piecing
+together the lost DeAngelis playhouse from directories, insurance maps and a single line in Jack's notebook.
+
+When Jake & Robbie flamed out in 1990, Travis, by then the station's board tech and all-round dogsbody, settled
+in behind the microphone and held mornings together for a year. His no-frills mix of new releases became the
+first version of Breaking Music. In 1994 his homemade recording rigs, a few handheld JVC camcorders and a box of
+tapes were the only reason the Nerve's Woodstock '94 coverage happened at all. He digitised those tapes later,
+and kept the originals.
+
+He is also the voice of the Nerve. Most of the station's liners and IDs are his, and outside the building he is
+a working voice actor, flying out to Los Angeles for a month or so at a time to record. That's part of why he
+works nights; the other part is that he likes them. His overnights are a choice, not a punishment, a tradition he
+inherited from Sin. Along with his best friend Zombie Boy George, who followed him around as a kid and never
+stopped, he looks after the Nerve's archives, digitisation and the decks, 8-tracks, vinyl and computers that let
+any DJ spin whatever they bring. At live remotes the two of them are crowd favourites.
+
 #### **Danielle**
 
 The current proprietor of the Rock Cafe since 1995. A music journalist and cellist from a young age, she
@@ -528,6 +697,10 @@ aficionado, her passion for discovering and sharing obscure tracks led her to Th
 the 2010's, she remains one of the newest DJs but still commands a large following of devoted listeners. Her
 unabashed queer and transness makes her show a haven and safe space for marginalized and queer listeners
 across the state and world.
+
+Luna never heard Sin live; she was born too late. She found her in the archive, on the overnight tapes Cynthia had
+made sure were kept: a trans woman on the same station thirty years earlier, doing queer activism on air before
+anyone called it that. The Indie Dive's place as a haven is Luna picking up what Sin started.
 
 **The Indie Dive**: Under Luna's guidance, “The Indie Dive” explores the depths of the indie universe, from
 shoegaze to post-rock, and everything in between. Her show is a mosaic of sound, featuring live sessions, deep
