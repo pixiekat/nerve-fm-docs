@@ -927,6 +927,29 @@ This clash became a testament to their dynamic as co-hosts: passionate about mus
 and always able to find harmony in the discord. It was a moment that solidified their status as icons of The
 Nerve Underground, embodying the station's commitment to raw, unscripted, and authentic broadcasting.
 
+#### Roxxy
+
+Affectionately known as ***The Metal Mistress***, Roxxy became the station's resident "metal chick" after
+interning for Elle D with Carrie Webb. She epitomizes the ethos of free-form radio and has been known to come
+in and decide to play the entirety of Stairway and then follow it up with the entirety of Shine On You Crazy
+Diamond, for no reason other than "she wanted to hear it".
+
+Holding the early evening 7-10 spot that she inherited from Elle D, she has one of the most loyal listenerships,
+with listeners often calling in to request local metal bands, reminisce about
+their favourite metal acts, or just talk about their favourite live sets. Roxxy's show often enjoys a healthy
+mix of classic 80s metal, unsigned acts, and complete live sets.
+
+A lifelong gamer girl, she recently was able to reveal that she got to do some voice work for "Grand Theft Auto
+VI", for The Chamber 106.6 radio station. In doing so, she also got to meet her idols from Slayer. It was Travis,
+already doing background voices on the game, who put her name forward when the station was being cast; she
+cornered him in the hallway before her first session for advice on not sounding like an idiot in a booth.
+
+She kept it quiet until the NDA lifted, then announced it the Nerve way: no press release, no hype. On the night,
+she opened at 7 with thirty unbroken minutes of Slayer, rare singles, old interviews and live cuts nobody had
+heard on radio, much of it shared with her by the band during the recording sessions. At 7:30 she cut straight
+into her own interview with Kerry King, and that was the announcement. The regulars had figured it out ten
+minutes in.
+
 #### Rayna
 
 Rayna came to the Nerve in the early 2000s. A veteran of both music and television, she began her career in
