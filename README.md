@@ -804,7 +804,9 @@ tapes were the only reason the Nerve's Woodstock '94 coverage happened at all. H
 and kept the originals.
 
 He is also the voice of the Nerve. Most of the station's liners and IDs are his, and outside the building he is
-a working voice actor, flying out to Los Angeles for a month or so at a time to record. That's part of why he
+a working voice actor, flying out to Los Angeles for a month or so at a time to record. Somewhere in the crowds
+of Vice City in "Grand Theft Auto VI" are a few of his background voices; it was on that job that he vouched for
+Roxxy for The Chamber 106.6. That's part of why he
 works nights; the other part is that he likes them. His overnights are a choice, not a punishment, a tradition he
 inherited from Sin. Along with his best friend Zombie Boy George, who followed him around as a kid and never
 stopped, he looks after the Nerve's archives, digitisation and the decks, 8-tracks, vinyl and computers that let
