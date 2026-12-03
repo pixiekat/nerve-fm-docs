@@ -319,6 +319,8 @@ could filter.
 - Travis, now board tech and all around dogsbody, holds the morning slot for a year; the original Breaking
   Music is born.
 - Ethan & Jared take over mornings (1992).
+- *Nerve TV*, a raw, uncut half-hour of studio bits and live performances, is sold to local stations one market
+  at a time; the Nerve's first life on television.
 - Danielle takes over the Rock Cafe.
 - A corporate takeover attempt (late 1990s); Ethan & Jared lead the fight on air, and the idea for the
   Underground is born.
@@ -979,6 +981,25 @@ As "The Rock Cafe" continues to broadcast, it carries with it the legacy of the 
 forward to the future of rock music and counterculture.
 
 ## NerveTV
+
+### Before NerveTV
+
+The Nerve was on video long before it had a channel. None of this was a master plan; it's simply the station
+moving with the technology of each decade, from tapes in the post to RealPlayer streams to a full channel. The
+one exception is the first move online, which was also a matter of survival. The names repeat because they were
+always just the station's name:
+
+1. **Mail-order videos (1980s).** Cynthia's camcorder tapes of interviews, in-studio sets and Wall signings,
+   traded by post.
+2. ***Nerve TV* (1990s).** A raw, uncut half-hour of studio bits and live performances, locally syndicated and
+   sold to stations one market at a time; it turned up wherever a station had a late-night half-hour to fill.
+3. **nervefm.com (late 1990s–2000s).** The station's own digital home, and the one step taken out of necessity.
+   With a conglomerate coming for the station, the Nerve needed somewhere no corporate owner, advertiser or
+   regulator could reach. It grew out of the takeover fight, the Underground, and Ethan & Jared taking on the
+   suits.
+4. **Nerve Digital (2000s).** Rayna arrives from MuchMusic and gives the digital side a creative director.
+5. **NerveTV (2020).** A new project, inspired by the 90s half-hour rather than continued from it. It shares the
+   name because, like everything else here, it's the Nerve on TV.
 
 In 2020, Nerve soft launched a new digital media portal on their website called NerveTV. Originally, a place for
 exclusive clips and content from the radio station, it has quickly grown to be a spiritual successor to channels
