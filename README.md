@@ -32,14 +32,16 @@ Websites:
 
 ## Location
 
-Nerve began in 1967 in a small two-story building on Tremont Street in Boston built around 1875. The building
-itself began life as one of the earliest broadcasters in Boston without even trying. In 1930, a working class
-tinkerer named **Jack DeAngelis** was experimenting with creating a low-power transmission signal to keep his
-neighborhood entertained during the great depression, as he figured radio would be an inexpensive way for the
-community to be engaged and entertained. Jack had a daughter, Margaret DeAngelis, who married Frank Caruso.
-Frank and Sam's dad, Angelo, were union friends from work, and it was Frank and Margaret who agreed to let Sam's
-dad carry the lease of the DeAngelis building, which had just shed the previous tenants, the US Department of
-Defense.
+Nerve began in 1967 in a small three-story townhouse on Tremont Street in Boston's South End, built around
+1875 on the stretch between Massachusetts Avenue to the south and East Berkeley Street to the north. The
+building itself began life as one of the earliest broadcasters in Boston without even trying.
+
+In 1930, a working class tinkerer named **Jack DeAngelis** was experimenting with creating a low-power
+transmission signal to keep his neighborhood entertained during the great depression, as he figured radio would
+be an inexpensive way for the community to be engaged and entertained. Jack had a daughter, Margaret DeAngelis,
+who married Frank Caruso. Frank and Sam's dad, Angelo, were union friends from work, and it was Frank and Margaret
+who agreed to let Sam's dad carry the lease of the DeAngelis building, which had just shed the previous tenants,
+the US Department of Defense.
 
 ### The DeAngelis Origins
 
