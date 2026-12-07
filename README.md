@@ -954,6 +954,44 @@ heard on radio, much of it shared with her by the band during the recording sess
 into her own interview with Kerry King, and that was the announcement. The regulars had figured it out ten
 minutes in.
 
+#### **Morgana** &mdash; ***riot grrl rave***
+
+Morgana came to the Nerve the way the Nerve likes best: she walked in the front door. Already a working music
+journalist covering the music beat for the alt weeklies in Boston and Providence, she spent most nights in the
+clubs between the two cities, catching bands nobody else was writing about. Many of them were Black bands from
+Boston's own scene, playing punk, metal and hardcore to rooms that rock radio never bothered to visit.
+
+One day she turned up on Tremont Street with a bag of tapes from those unsigned bands and told whoever was on
+the board that the station should be playing them. Danny listened to the tapes, then listened to her talk about
+them, and told her what anyone who has heard her show already knows: "You know your stuff."
+
+She came up the way so many Nerve voices do, through Morning Mayhem on the Underground, first with short
+segments spotlighting a band or a scene, then longer ones, until the segments became a show of their own.
+
+**riot grrl rave**: Two hours every weekday evening on the Underground. Not because anyone wanted her tucked
+away, but because it's exactly what the Underground was built for: a channel nobody can tell what to play.
+Morgana digs into Black-fronted punk, metal and riot grrl, and keeps going wherever the thread leads: fusion,
+rapcore, R&B, funk, and whatever Jimi was. It is a retrospective of Black music told from a Black perspective,
+with a journalist's research and a fan's heart, reclaiming the history of genres that Black artists helped build
+and were too often written out of. Unapologetically Black, queer, and feminist.
+
+Morgana also turns up on the main channel, but riot grrl rave is Underground-only, and it is the show people
+mean when they talk about the Underground sound.
+
+Recognisable anywhere by her red hair and leather bracelets, she still writes, still goes to shows, and still
+brings in tapes. Some of the bands she first carried through the door have since signed the Wall.
+
+Among the decks she spins on is one with its own history: the turntable Jimi Hendrix guest DJ'd on during his
+one visit to the Nerve. Travis restored it, along with a handful of the station's original decks, and wired it
+into the Underground studio, so it sits a few feet from what's left of Jack DeAngelis's console, still in working
+order and still in use, because nothing at the Nerve is too precious to play.
+
+She is not the Nerve's first Black host, and she would be the first to say so. Black DJs were on the air through
+the station's raw early years, when the Nerve was playing disco, funk and soul alongside the rock, and hip-hop has
+been part of the Nerve's sound for as long as rap and rock have been talking to each other: Run-DMC and Aerosmith,
+the Beastie Boys, Onyx, Cypress Hill, DMX. Morgana didn't bring any of it to the station. She carries on
+something that has been in its DNA since the beginning.
+
 #### Rayna
 
 Rayna came to the Nerve in the early 2000s. A veteran of both music and television, she began her career in
